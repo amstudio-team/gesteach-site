@@ -27,7 +27,7 @@ import posixpath
 import re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-SITE = "https://amprojectsteam.github.io/gesteach-site/"
+SITE = "https://amstudio-team.github.io/gesteach-site/"
 CONTACT = "am.projects.team@gmail.com"
 
 # Italian page -> English page, in sitemap order. A new page is added here.
@@ -236,7 +236,7 @@ def footer(page, lang, projects):
             '  <footer class="site-footer site-footer--slim">',
             *cta,
             f'    <p class="footer-bottom">© 2026 AM Studio{dot}<a href="{rel(page, local("privacy-sito.html", lang))}">'
-            f'{t["privacy"]}</a>{dot}<a href="https://github.com/amprojectsteam">GitHub</a></p>',
+            f'{t["privacy"]}</a>{dot}<a href="https://github.com/amstudio-team">GitHub</a></p>',
             '  </footer>',
         ])
     projects_links = [f'<li><a href="{rel(page, local(p["href"], lang))}">{esc(p["name"])}</a></li>'
@@ -267,7 +267,7 @@ def footer(page, lang, projects):
         f'        <p>{t["blurb"]}</p>',
         f'        <p class="footer-head">{t["social"]}</p>',
         '        <ul class="socials">',
-        f'          <li><a href="https://github.com/amprojectsteam" aria-label="{t["github"]}">{GITHUB}</a></li>',
+        f'          <li><a href="https://github.com/amstudio-team" aria-label="{t["github"]}">{GITHUB}</a></li>',
         '        </ul>',
         '      </div>',
         *column("projects", t["projects"], projects_links),
